@@ -1,25 +1,28 @@
 import { Grid, GridItem, Show } from "@chakra-ui/react";
 import GameGrid from "./components/GameGrid";
 import NavBar from "./components/NavBar";
+import './App.css';
+import SectionAboutMe from './components/SectionAboutMe';
+import SectionEducation from './components/SectionEducation';
+import SectionProjects from './components/SectionProjects';
+import SectionMain from './components/SectionMain';
+import Footer from './components/Footer';
+
+import { I18nextProvider } from "react-i18next";
+import i18next from "i18next";
 
 function App() {
-  return (
-    <Grid
-      templateAreas={{
-        base: `"nav" "main"`,
-        lg: `"nav nav" "aside main"`, // wider than 1024px
-      }}
-    >
-      <GridItem area="nav">
-        <NavBar></NavBar>
-      </GridItem>
-      <Show>
-        <GridItem area="aside">Aside</GridItem>
-      </Show>
-      <GridItem area="main">
-        <GameGrid></GameGrid>
-      </GridItem>
-    </Grid>
+
+    return (
+    <>
+    
+    <SectionMain>
+    </SectionMain>
+    <SectionAboutMe></SectionAboutMe>
+    <SectionEducation></SectionEducation>
+    <SectionProjects></SectionProjects>
+    <Footer></Footer>
+    </>
   );
 }
 

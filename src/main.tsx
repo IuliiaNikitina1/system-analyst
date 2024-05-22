@@ -1,17 +1,19 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import { ChakraProvider, ColorModeScript } from "@chakra-ui/react";
 import App from "./App";
-import theme from "./theme";
 import "./index.css";
+
+import { I18nextProvider } from "react-i18next";
+import i18next from "i18next";
+
+i18next.init({
+  interpolation: { escapeValue: false }, // React already does escaping
+});
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>
-    <ChakraProvider theme={theme}>
-      <ColorModeScript
-        initialColorMode={theme.config.initialColorMode}
-      ></ColorModeScript>
+    <I18nextProvider i18n={i18next}>
       <App />
-    </ChakraProvider>
+    </I18nextProvider>
   </React.StrictMode>
 );
