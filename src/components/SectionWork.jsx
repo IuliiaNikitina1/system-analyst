@@ -74,6 +74,7 @@ const SectionWork = () => {
                     <div class="responsibilities">
                         <h4>{t("key-responsibilities")}</h4>
                         <ul>
+                            {/* My tasks */}
                             <li>{t("exp-fullhouse-task-1")}</li>
                             <li>{t("exp-fullhouse-task-2")}</li>
                             <li>{t("exp-fullhouse-task-3")}</li>
