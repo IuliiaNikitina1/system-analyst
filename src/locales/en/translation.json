@@ -1,53 +1,285 @@
 {
     "about-me": "Skills",
-    "about-me-section-text": "I create web-applications using React and write code on JavaScript and TypeScript. I also have a good experience working with HTML and CSS/SASS. A detailed description of my experience in different technologies is given in a Hard Skills section.",
+    "about-me-section-text": "-",
     "education": "Education",
-    "projects": "Projects",
+    "portfolio": "Portfolio",
+
+    "academic-education": "Academic",
+    "courses": "Courses",
+    "education-in-companies": "In companies",
+    "work-experience": "Work experience",
+
+
+
+    "html-experience": "I have used HTML for more than 2 years. I have created more than 15 projects and improve my skills by reading articles and taking online courses.",
+    "css-experience": "I have used CSS (and SASS) for more than 2 years. I have created more than 15 projects.",
+    "react-experience": "I have learned and used React since 2023. I have created about 10 projects and constantly improve my skills by reading articles and taking online courses.",
+
+    "python-experience": "I have learned Python at school and at university, used it for visualisation and data analysis (using Pandas).",
+    "javascript-experience": "I have learned JavaScript from 2023. To improve my skills I use documentation and online courses.",
+    "typescript-experience": "I have learned TypeScript from 2024. My diploma project was created using TS, as well as some other study projects. To improve my skills I use documentation.",
+    "c-plus-experience": "I have learned C++ at school and at university, so I know basic syntax and have some practical experience.",
+
+    "sql-experience": "I have a good knowledge of SQL. I have taken several courses on educational platforms and used SQL in my study projects at university. To keep my knowledge up-to-date I regularly practice solving tasks (on SQL Academy and Leetcode) and attend online courses. I have certificates confirming their successful completion.",
+
+    "bpmn-experience": "I know basic elements and rules of BPMN notation and have a small practical experience.",
+    "uml-experience": "I have an experience designing UML-diagrams, including Use Case, Class, Activity, State Machine and Sequence diagrams. I use PlantUML.",
+
+    "mysql-db-experience": "I have worked in MySQL as a part of my study projects and designed relational databases there.",
+    "ms-sql-server-db-experience": "I also have experience working in Microsoft SQL Server: designing databases, creating and modifying tables and writing different complex SQL-requests.",
+
+    "identifying-reqs": "Identifying system requirements",
+    "documenting-reqs": "Documentation of requirements",
+    "identifying-reqs-experience": "I have a good knowledge of system requirements and have identified and analysed functional, non-functional, business and other requirements while attending an intensive course in IT company.",
+    "documenting-reqs-experience": "While studying I used such types of documentation as writing User Stories, prototyping, modelling diagrams and writing support documentation.",
+
+    "designing-computer-nets": "Design of computer networks",
+    "designing-computer-nets-experience": "As a part of my bachelor programme I have designed different computer networks using Cisco Packet Tracer. I also have a good knowledge of IP-telephony, cloud services and other technologies.",
+    "nets-administration": "Systems administration",
+    "nets-administration-experience": "I have experience working with different operating systems, including Windows, MacOS and Linux, as well as performing tasks of a system administrator.",
+    "virtualisation": "Virtualisation",
+    "virtualisation-experience": "I also have worked with virtualisation functions multiple times, including not only using VirtualBox and other software to switch between operating systems, but also creating private virtual connections.",
+
+    "business-knowledge": "Knowledge of business",
+    "economy-knowledge": "Knowledge of economics",
+    "economy-knowledge-details": "I have solid fundamental knowledge in economics, as well as experience in team projects, including planning a business strategy, carrying out market analysis, risk prediction and other activities.",
+    "crm-knowledge": "Understanding of CRM systems",
+    "crm-knowledge-details": "Moreover, I have some experience working in a system 1C:Enterprise and understanding of how CRM systems work.",
+
+
+
     "section-education-title": "Education",
     "section-about-me-title": "Skills",
-    "section-projects-title": "Projects",
+    "section-portfolio-title": "Work experience",
+    "courses-title": "Completed courses",
+
+
+    "web-development-courses": "Web-development",
+    "programming-courses": "Programming",
+    "analysis-courses": "Data Analysis",
+
+
+    "author": "Author:",
+    "platform": "Platform:",
+    "content": "What did I learn?",
+    "js-content": "JS fundamentals, modern OOP, asynchronous JS, building 6 projects, modern ES6+ etc.",
+    "react-content": "Building reusable components, managing component state, creating forms with React Hook Forms, form validation with Zod, project deployment, connecting projects to backend etc.",
+    "nodejs-content": "Using NPM, building RESTful apps using Node and Express.js, storing and retrieving data using Mongoose, authentication and authorization, writing unit tests etc.",
+    "advanced-web-develop-content": "CSS animations, GitHub, advanced design using CSS/SASS, adaptive design, NPM, intoduction to CSS Grid etc.",
+    "fundamental-js-content": "JS syntax, arrays and objects, events, JS libraries, synchronous/asynchronous programming, HTTP-requests, REST API principles etc.",
+    "data-analysis-in-r-content": "Data pre-processing, analysis of variance, correlation, simple and multiple linear regression, logistic regression.",
+    "python-content": "Syntax, arrays, objects, functions, dictionaries, modules, library Matplotlib etc.",
+    "c-plus-content": "Syntax, arrays, objects, functions, dictionaries etc.",
+    "bonus-track-content": "Data storage and processing, methods of statistical data processing, Machine Learning.",
+    "interactive-sql-content": "Requests to separate and joined tables, analysing data in databases.",
+
+    "advanced-web-develop": "Advanced Web Development",
+    "dmitriy-fokeev": "Dmitriy Fokeev",
+    "fundamental-js": "Fundamental JavaScript",
+    "mikhail-nepomnyashchiy": "Mikhail Nepomnyashchiy",
+    "data-analysis-in-r": "Data Analysis in R",
+    "programming-in-python": "Programming in Python",
+    "introduction-to-programming": "Introduction to Programming (С++)",
+    "yandex-academy-and-hse": "Yandex Academy and HSE",
+    "bonus-track": "Programme 'Methods of Data Analysis'",
+    "itmo-university": "ITMO University",
+    "interactive-sql": "Interactive SQL Simulator",
+    "far-eastern-federal-uni": "Far-Eastern Federal University",
+    
     
     "time-management": "Time Management",
     "creativity": "Creativity",
     "communication": "Communication",
     "problem-solving": "Problem-solving skills",
+
     "time-management-proof": "I always create a list of tasks for a day and keep track of goals set for a week and a month. It helps me to stay productive and simultaneously study at university, teach English, create functional web-applications, take programming courses, do sports, learn languages, travel and do a lot more inspiring things.",
     "creativity-proof": "I make and accomplish ideas of my projects completely alone. At the moment I have already created an application which helps to set an itinerary for a trip to my home city (Saint-Petersburg). I am also working on an application for keeping a personal diary of nutrition and sport activities. I love starting new projects and finding approaches to untrivial tasks.",
     "communication-proof-1": "During two years I was a member of a volunteering club 'Buddy System' at my university. I was a buddy for several students from European and Asian countries and easily got into contact with everyone. Apart from helping foreign students with accommodation and visas my goal was to help them settle in fast in Saint-Petersburg and feel at home there.",
     "communication-proof-2": "My communicative skills are also well illustrated by my two-year teaching experience. Over this time I've conducted more than 1000 English lessons and had 9 students at the peak, each of them had found me through recommendations of each other. I've been working with adults from 16 to 45 years with a different level of knowledge, different goals, from different professional spheres. However, I've developed warm and trust relationships with everyone and helped all of my students achieve their goals, from integration in international IT-companies to successful university enrolment.",
-    "problem-solving-proof": "I like to look for solutions of difficult problems and do it pretty fast. It is especially evident when it comes to finding ways to implement a certain functionality or fix an error. While working on my bachelor thesis I had to learn some necessary technologies almost from scratch, including React library and API of one navigation service. I have accomplished all my goals successfuly, with the help of documentation and study courses.",
+    "problem-solving-proof": "I like to look for solutions of difficult problems and do it pretty fast. It is especially evident when it comes to finding ways to implement a certain functionality or fix an error. While working on my bachelor thesis I had to learn some necessary technologies almost from scratch, including React library and API of one navigation service. I have accomplished all my goals successfully, with the help of documentation and study courses.",
 
     "languages": "Languages",
-    "i-am-iuliia": "I am Iuliia",
-    "frontend-developer": "Frontend-developer who also knows Backend",
+    "i-am-iuliia": "Iuliia Nikitina",
+    "profession": "System Analyst",
     "my-media": "My social media:",
     "choose-a-language": "Choose a language",
     "my-cv": "My CV:",
+
+
+
+    "school": "School",
     "school-619": "General Secondary School №619", 
-    "school-location": "Saint-Petersburg, Russia",
+    "spb-location": "Saint-Petersburg, Russia",
     "school-grade": "5.0 / 5.0 (A)",
+    "bachelor": "Bachelor",
     "ITMO": "National Research University of Information Technologies, Mechanics and Optics (ITMO)",
-    "ITMO-location": "Saint-Petersburg, Russia",
     "ITMO-faculty": "Faculty of Infocommunication Technologies",
     "ITMO-programme": "Specialization: Cloud and Network Technologies",
     "grade": "Average grade:",
     "ITMO-grade": "4.9 / 5.0 (A)",
+    "exchange": "Student exchange",
     "DIT": "Deggendorf Institute of Technology (DIT)",
     "DIT-location": "Deggendorf, Germany",
     "DIT-description": "Student Exchange programme. International Computer Science (WS 2023/24)",
-    "html-experience": "I've been learning HTML for more than 2 years now and used it in more than 15 study projects. While working on apps I use documentation.",
-    "css-experience": "I've been learning CSS for more than 2 years now and used it in more than 15 study projects. While working on apps I use documentation.",
-    "js-experience": "I've been learning JavaScript for about 2 years. In the beginning I wrote code using vanilla JS, but since 2023 I've been creating websites using React. Apart from documentation I also took a couple of JavaScript courses. In particular, 'React 18 for Beginners' by Mosh Hamedani.",
-    "ts-experience": "My experience in TypeScript is about one year. My diploma project was written in this language due to the need for strict typisation.",
-    "react-experience": "I've been creating projects with React for about 2 years, using JavaScript or Typescript depending on my needs. Apart from docuumentation I also took a couple of React courses. In particular, 'The Complete JavaScript Course 2023' by Jonas Schmedtmann on Udemy.",
-    "db-experience": "I've worked with relational databases as a part of my bachelor's programme and programme of student exchange. I have a good practical knowledge in how to write SQL-requests and have an experience in working with Microsoft SQL Server and Oracle database. Apart from that, I'm also familiar with MongoDB and other NoSQL systems.",
-    "sass-experience": "I've used SASS in several study projects.",
-    "adaptive-experience": "I implement adaptive web-design in all my projects. I usually adapt styles of websites for the screens of laptops, tablets and mobile phones.",
+    "master": "Master",
+    "THN": "Technische Hochschule Nürnberg (Georg Simon Ohm)",
+    "THN-programme": "Informatics",
+    "THN-grade": "1.6 (A)",
+    "THN-location": "Nuremberg, Germany",
+    "programme": "Programme",
 
-    "web-application": "Web-application:",
-    "filter-locations": "- filtering locations in the city based on users' interests",
-    "loved": "- saving favourite locations",
-    "map": "- adding placemarks on a map",
 
-    "my-email": "My email:"
+
+    "relational-db": "Relational databases",
+    "relational-db-experience": "-",
+    "programming": "Programming",
+    "programming-experience": "-",
+    "web": "Web-development",
+    "web-experience": "-",
+    "modelling": "Modelling (BPMN/UML)",
+    "modelling-experience": "-",
+    "computer-networks": "Computer Networks",
+    "computer-networks-experience": "-",
+    "documentation-management": "Managing requirements",
+    "documentation-experience": "-",
+
+
+    "now": "now",
+    "intensiv": "Intensive",
+    "internship": "Internship",
+
+
+    "responsibilities": "My Responsibilities",
+    "programme-name": "Programme",
+    "system-analysis": "System Analysis",
+    "topics": "Topics",
+
+
+
+    "aston-content-1": "Requirements gathering and documentation",
+    "aston-content-2": "Information system design",
+    "aston-content-3": "Working with UML notation",
+    "aston-content-4": "Application integration",
+    "aston-content-5": "Software testing and quality assurance",
+    "aston-content-6": "Prototyping",
+    "aston-content-7": "Software architecture analysis",
+
+
+
+    "position": "Position",
+    "system-analyst": "System Analyst",
+    "IT-administrator": "IT Administrator",
+
+    "key-responsibilities": "Key Responsibilities",
+    "key-achievements": "Key Achievements",
+
+
+
+    "3-months": "3 months",
+    "7-months": "7 months",
+    "1-year-3-months": "1 year 3 months",
+
+    "geretsried-location": "Geretsried, Germany",
+    "online": "Remote",
+    "hybrid": "Hybrid",
+    "it-administrator": "IT-Administrator",
+
+
+
+    "exp-fullhouse-general": "Since December 2024 I have been working at Fullhouse IT-Services AG, the company providing complex IT solutions for businesses, including system support, cybersecurity and cloud services.",
+    
+    "exp-fullhouse-task-1": "Consulting, planning, implementation, and further development of IT infrastructure and cybersecurity projects",
+    "exp-fullhouse-task-2": "Installation, further development, and maintenance of customer environments",
+    "exp-fullhouse-task-3": "Customer support through remote and on-site assistance",
+    "exp-fullhouse-task-4": "Supporting sales during the pre-sales phase",
+    "exp-fullhouse-task-5": "Administrative tasks in Microsoft and Linux environments",
+    "exp-fullhouse-task-6": "Design and setup of cloud projects",    
+    
+    "developed": "Developed",
+    "exp-fullhouse-ach-1-1": " a transparent risk analysis process, which ",
+    "accelerated": "accelerated",
+    "exp-fullhouse-ach-1-2": "the team’s response.",
+    "expanded": "Expanded",
+    "exp-fullhouse-ach-2-1": " the company's knowledge base and ",
+    "reduced": "reduced",
+    "exp-fullhouse-ach-2-2": "risk identification time.",
+    "automated": "Automated",
+    "exp-fullhouse-ach-3": " business process support.",
+
+
+
+    "exp-spielarchiv-general-1": "For 7 months, I worked as a system analyst on an IT project for the",
+    "digitalization": "digitalization",
+    "exp-spielarchiv-general-2": "of the board game 'Treasure Island' in cooperation with the German",
+    "deutsches-spielarchiv": "National Toy Museum",
+    "exp-spielarchiv-general-3": "(Deutsches Spielarchiv) in Nuremberg. Our task was to develop a game specifically for the event",
+    "science-night": "'Science Night'",
+    "exp-spielarchiv-general-4": "(Die Lange Nacht der Wissenschaft), which took place in Nuremberg in October 2025.",
+    "exp-spielarchiv-task-1-1": "Сollection and",
+    "analysis": "analysis",
+    "exp-spielarchiv-task-1-2": "of functional, non-functional and business",
+    "exp-spielarchiv-task-1-3": "requirements",
+    "exp-spielarchiv-task-2-1": "Communication",
+    "exp-spielarchiv-task-2-2": "with museum",
+    "exp-spielarchiv-task-2-3": "representatives",
+    "exp-spielarchiv-task-3-1": "Project documentation within the",
+    "exp-spielarchiv-task-3-2": "Game Design Document",
+    "exp-spielarchiv-task-4-1": "Role of the",
+    "exp-spielarchiv-task-4-2": "Scrum Master",
+    "exp-spielarchiv-task-4-3": ": organizing and summarizing team meetings, including Sprint Planning, Sprint Reviews and Retrospectives, as well as monitoring compliance with deadlines and Scrum methodology rules",
+
+
+
+    "exp-aston-general": "At Aston, I completed a 3-month intensive practice, acquiring robust hands-on experience. I was solving multifaceted business analysis challenges within an expert team.",
+    "exp-aston-task-1": "Collection and analysis of business, functional and non-functional requirements for the project;",
+    "exp-aston-task-2-1": "Creating a UI",
+    "prototype-exp": "prototype",
+    "exp-aston-task-2-2": "and documentation for a food ordering website",
+    "exp-aston-task-3-1": "Design of the",
+    "db": "database",
+    "exp-aston-task-3-2": "for the client's project",
+    "exp-aston-task-4-1": "Design of",
+    "api-integrations": "API integrations,",
+    "exp-aston-task-4-2": "analysis of the optimal solution",
+    "creating": "Creating",
+    "exp-aston-task-5": "UML- and BPMN-diagramms",
+
+
+
+    "databases": "Databases",
+
+    "show-all": "Show all",
+    "documentation": "Documentation",
+
+    "case-1": "Web-service for restaurant delivery",
+    "case-2": "Application for planning trips to Saint-Petersburg",
+
+    "description": "Description",
+    "portfolio-case-1-description": "The web-application enables clients to choose dishes from a restaurant's menu and order delivery.",
+    "portfolio-case-2-description": "The web-application helps the guests of Saint-Petersburg to find interesting locations in the city and build the route.",
+
+    
+    "project": "Project",
+    "graduation-work": "Graduation Qualification Project",
+
+    "client": "Organization",
+    "ITMO-uni": "ITMO University",
+
+    "requirements": "Requirements",
+    "modelling-uml": "UML-models",
+    "prototype": "Prototype",
+    "db-design": "Database Design",
+    "demonstration": "Demonstration",
+
+    "business-reqs": "Business requirements",
+    "user-stories": "User Stories",
+    "acceptance-criteria": "Acceptance Criteria",
+    "functional-reqs": "Functional requirements",
+    "nonfunctional-reqs": "Nonfunctional requirements",
+
+    "cathedrals-page": "Cathedrals",
+    "fav-page": "Favourites",
+    "route-page": "Route",
+
+    "email-me": "Send me an email"
 }
